@@ -1,0 +1,27 @@
+AntalaWebStudio – HTML Website Template
+
+Thank you for purchasing this template.
+
+Template Type:
+HTML / CSS / JavaScript
+
+Features:
+- Fully Responsive Design
+- Clean & Modern Layout
+- Easy to Customize
+- Cross Browser Compatible
+- Well Commented Code
+
+Files Included:
+- HTML Files
+- CSS Files
+- JavaScript Files
+- Documentation
+
+For detailed instructions, please check the documentation folder.
+
+Support:
+If you need help, please contact us via ThemeForest profile page.
+
+Author:
+Kaushik Patel (AntalaWebStudio)
